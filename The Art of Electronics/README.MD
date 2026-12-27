@@ -1,9 +1,6 @@
 The Art of Electronics (Chapter 1-5)
 
 Incomplete:
->Fig 2.56 [OPA860 - Operational Amplifier] ($4.90)\
->Fig 3.66 [MAX4509 - Multiplexer Switch] ($17.56)\
->Fig 3.73 [AD7510DI - Quad Analog Switch] ($6.99)\
->Fig 3.84 [AD712KRZ - Highspeed Switch] ($12.08)
+>Chapter 6 because the multi-meter limited content in graphs.
 
 Cite: Horowitz, Paul and Winfield Hill. (1980). The Art of Electronics.
